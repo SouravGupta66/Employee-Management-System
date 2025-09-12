@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+*{
+    color: white;
+}
+body {
+   background-color: black;
+}
+#tasklist::-webkit-scrollbar {
+    display: none;
+}
+/* Make entire calendar background dark */
+.react-calendar {
+  background-color: #1E293B !important;  /* slate-800 */
+  color: white !important;
+  border: none;
+  border-radius: 0.5rem;
+  width: 100%;
+  font-family: inherit;
+}
+
+/* Top navigation (month/year and arrows) */
+.react-calendar__navigation {
+  background-color: #1E293B !important;
+}
+
+.react-calendar__navigation button {
+  color: white !important;
+  background-color: transparent !important;
+  border: none;
+}
+
+.react-calendar__navigation button:enabled:hover {
+  background-color: #334155 !important;  /* slate-700 */
+  border-radius: 0.25rem;
+}
+
+/* Calendar tiles (dates) */
+.react-calendar__tile {
+  background-color: transparent !important;
+  color: white !important;
+  border-radius: 0.25rem;
+  padding: 0.5rem 0.75rem;
+}
+
+.react-calendar__tile--active {
+  background: #3B82F6 !important;  /* blue-500 */
+  color: white !important;
+}
+
+.react-calendar__tile:enabled:hover {
+  background-color: #475569 !important; /* slate-600 */
+  cursor: pointer;
+}
+
+/* Remove bottom border shadows from outer wrapper (optional) */
+.react-calendar-wrapper {
+  background: none !important;
+  border-radius: 0.5rem;
+}
